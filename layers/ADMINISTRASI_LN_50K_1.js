@@ -1,0 +1,1 @@
+var json_ADMINISTRASI_LN_50K_1 = {"type":"FeatureCollection","name":"ADMINISTRASI_LN_50K_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
